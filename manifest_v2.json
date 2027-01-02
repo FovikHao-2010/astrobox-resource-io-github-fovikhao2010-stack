@@ -28,10 +28,14 @@
   ],
   "downloads": {
     "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/xingya-stack-v1.0.2.rpk",
-      "versionCode": 3,
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-watch.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        },
         {
           "version": "1.0.2",
           "content": "激活改为 16 位离线激活码，输入即可激活、不用联网；旧版 8 位码凭订单联系作者免费换新码。"
@@ -43,29 +47,59 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/stack-v1.1.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/stack-v1.1.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/stack-v1.1.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.1.0",
-      "file_name": "downloads/stack-v1.1.0-xmb9.rpk",
-      "versionCode": 4
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-xmb9.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/stack-v1.1.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.2.0",
+      "file_name": "downloads/stack-v1.2.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "v1.2.0 新增每日挑战: 主菜单「每日挑战 M/D」按钮进入当日专属关卡 (8 种图案、4 层、54 张牌), 同一天所有玩家同一关, 次日自动换新; 通关后按钮显示 ✓。每日关同样保证有解。新增退出按钮 (激活页/菜单/自定义/游戏中/弹窗), 游戏内原「退出」改为「菜单」回主菜单, 右上新增真正退出应用。返回键游戏中回主菜单。试玩切后台回来按剩余时间继续计时, 防连点与历史记录上限, 提升稳定性。"
+        }
+      ]
     }
   },
   "ext": {}
